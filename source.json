@@ -22,12 +22,12 @@
       "screenshots": [],
       "versions": [
         {
-          "version": "2.9.0",
-          "buildVersion": "290",
-          "date": "2026-12-25T13:45:17Z",
-          "localizedDescription": "AZCar 2.9.0：补全首页快捷入口跳转（远程看车 / 局域网记录仪 / 哨兵事件 / 绑定与设置），头像直达我的、铃铛直达事件；远程看车单次租约由 1 分钟延长为 3 分钟（请求 ttl=180，倒计时同步 03:00）；更新应用图标并清理旧品牌文案。",
-          "downloadURL": "https://tc.c11.azui.pw/azcar/ipa/AZCar-2.9.0.ipa",
-          "size": 1253846,
+          "version": "2.9.1",
+          "buildVersion": "291",
+          "date": "2026-12-25T18:19:10Z",
+          "localizedDescription": "AZCar 2.9.1：哨兵事件交互优化——首个事件保留大图与「查看原图 / 查看录像」按钮，其余事件点击整行任意位置即可进入事件原图页；事件大图卡片支持整卡轻点进入事件原图；修复事件行子视图拦截点击、未就绪事件点击只弹录像提示而无法进入原图的问题。",
+          "downloadURL": "https://tc.c11.azui.pw/azcar/ipa/AZCar-2.9.1.ipa",
+          "size": 1254687,
           "minOSVersion": "16.0"
         }
       ],
@@ -41,9 +41,9 @@
           ]
         }
       },
-      "version": "2.9.0",
-      "versionDate": "2026-12-25T13:45:17Z",
-      "size": 1253846
+      "version": "2.9.1",
+      "versionDate": "2026-12-25T18:19:10Z",
+      "size": 1254687
     }
   ]
 }
