@@ -42,4 +42,6 @@ AZCar 是原生 iOS 客户端，只连接 AZMovie，不包含云车控：
 - `icon.png`、`qr.png` — 源图标与扫码添加源二维码
 - `index.html` — 源主页
 
+> 注意：`appPermissions.privacy` 只能是 `[String: String?]` 的 `NS*UsageDescription` 字段；`NSBonjourServices` 是数组，必须只放在 App 的 `Info.plist` 中，写进 `source.json` 会导致 SideStore 解码整份源失败（`typeMismatch`）而无法刷新。
+
 后续发版：构建新 IPA 后上传到国内阿里云 `47.112.133.234:/opt/azcar-source/ipa/AZCar-<版本>.ipa`，更新服务器上的 `source.json`、`index.html`、`qr.png`、`README.md`；GitHub 仓库保留旧源地址兼容入口并同步更新。

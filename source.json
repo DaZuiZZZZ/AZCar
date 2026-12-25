@@ -35,10 +35,7 @@
         "entitlements": [],
         "privacy": {
           "NSLocalNetworkUsageDescription": "用于在同一 Wi-Fi 或手机热点下发现 AZMovie 车机，并直接查看车机 U 盘中的记录仪录像",
-          "NSCameraUsageDescription": "用于扫描 AZMovie「AZCar 同步」页上的绑定二维码",
-          "NSBonjourServices": [
-            "_azcar._tcp"
-          ]
+          "NSCameraUsageDescription": "用于扫描 AZMovie「AZCar 同步」页上的绑定二维码"
         }
       },
       "version": "2.9.1",
