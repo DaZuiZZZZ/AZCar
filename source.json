@@ -1,8 +1,8 @@
 {
   "name": "AZCar 源",
   "identifier": "com.azcar.app.source",
-  "subtitle": "AZMovie 联动 · 局域网记录仪与远程看车",
-  "description": "AZCar 是原生 iOS 客户端：只连接 AZMovie，支持扫码/6 位绑定码配对、远程哨兵开关、四路远程看车与单路放大、哨兵事件原图、转向补盲与仪表投屏设置、局域网查看车机 U 盘记录仪（按当前 iPhone 网段扫描）。",
+  "subtitle": "AZMovie 联动 · 零跑云可选直连 · 远程看车与记录仪",
+  "description": "AZCar 是原生 iOS 客户端：连接 AZMovie，支持扫码/6 位绑定码配对、远程哨兵开关、四路远程看车与单路放大、哨兵事件原图、局域网查看车机 U 盘记录仪；并可选直连零跑中国区官方云登录，在远程看车时按 AZMovie 最后心跳自动发送「关闭电池加热」唤醒休眠车辆。",
   "iconURL": "https://tc.c11.azui.pw/azcar/icon.png",
   "website": "https://tc.c11.azui.pw/azcar/",
   "tintColor": "#2F6BFF",
@@ -14,20 +14,20 @@
       "name": "AZCar",
       "bundleIdentifier": "com.azcar.app",
       "developerName": "AZCar",
-      "subtitle": "AZMovie 联动 · 远程看车与记录仪",
-      "localizedDescription": "AZCar（原生 UIKit，iOS 16+）仅连接 AZMovie 车机端。支持扫码/6 位绑定码配对、多台 AZMovie 绑定、远程哨兵开关、四路远程看车与单路放大、3 分钟看车租约、哨兵事件原图、局域网查看车机 U 盘记录仪；首页提供远程看车、局域网记录仪、哨兵事件、绑定与设置四个快捷入口。",
+      "subtitle": "AZMovie 联动 · 零跑云唤醒与记录仪",
+      "localizedDescription": "AZCar（原生 UIKit，iOS 16+）以 AZMovie 联动为主，并支持可选直连零跑中国区官方云登录（「我的」顶部蓝色用户栏进入，凭据只存本机、不经 AZCar 服务器转发）。支持扫码/6 位绑定码配对、多台 AZMovie 绑定、远程哨兵开关、四路远程看车与单路放大、3 分钟看车租约、哨兵事件原图、局域网查看车机 U 盘记录仪；登录零跑云并设置 4 位操作密码后，点击远程看车会先检查 AZMovie 最后心跳，超过约 8 秒判定休眠并下发关闭电池加热唤醒指令。",
       "iconURL": "https://tc.c11.azui.pw/azcar/icon.png",
       "tintColor": "#2F6BFF",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "2.9.1",
-          "buildVersion": "291",
-          "date": "2026-12-25T18:19:10Z",
-          "localizedDescription": "AZCar 2.9.1：哨兵事件交互优化——首个事件保留大图与「查看原图 / 查看录像」按钮，其余事件点击整行任意位置即可进入事件原图页；事件大图卡片支持整卡轻点进入事件原图；修复事件行子视图拦截点击、未就绪事件点击只弹录像提示而无法进入原图的问题。",
-          "downloadURL": "https://tc.c11.azui.pw/azcar/ipa/AZCar-2.9.1.ipa",
-          "size": 1254687,
+          "version": "2.9.2",
+          "buildVersion": "292",
+          "date": "2026-12-25T19:45:07Z",
+          "localizedDescription": "AZCar 2.9.2：新增可选的零跑官方云直连登录——从「我的」点击顶部蓝色用户状态栏进入蓝白风格登录页，短信验证码直连零跑中国区官方云，登录后设置 4 位操作密码；远程看车先读取 AZMovie 最后心跳，超过约 8 秒视为休眠，自动下发 cmdId 160 {\"value\":\"ptcoff\"}（关闭电池加热）尝试唤醒，最长等待 60 秒，心跳恢复后继续原拉流流程。未登录保持原看车流程；支持查看登录状态与退出登录。DEBUG mock 登录/操作密码/退出流程与原有 UI 测试全部通过。",
+          "downloadURL": "https://tc.c11.azui.pw/azcar/ipa/AZCar-2.9.2.ipa",
+          "size": 1372793,
           "minOSVersion": "16.0"
         }
       ],
@@ -38,9 +38,9 @@
           "NSCameraUsageDescription": "用于扫描 AZMovie「AZCar 同步」页上的绑定二维码"
         }
       },
-      "version": "2.9.1",
-      "versionDate": "2026-12-25T18:19:10Z",
-      "size": 1254687
+      "version": "2.9.2",
+      "versionDate": "2026-12-25T19:45:07Z",
+      "size": 1372793
     }
   ]
 }
