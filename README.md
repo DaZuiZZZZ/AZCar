@@ -1,8 +1,8 @@
 # AZCar · SideStore 源
 
-- 源地址：<https://yc.azui.pw/azcar/source.json>（实际静态文件托管在国内阿里云 `47.112.133.234:/opt/azcar-source`，由 `https://yc.azui.pw/azcar/` 反代）
-- 一键添加：`sidestore://source?url=https%3A%2F%2Fyc.azui.pw%2Fazcar%2Fsource.json`
-- 网页入口：<https://yc.azui.pw/azcar/>
+- 源地址：<https://tc.c11.azui.pw/azcar/source.json>（实际静态文件托管在国内阿里云 `47.112.133.234:/opt/azcar-source`，由 `https://tc.c11.azui.pw/azcar/` 反代）
+- 一键添加：`sidestore://source?url=https%3A%2F%2Ftc.c11.azui.pw%2Fazcar%2Fsource.json`
+- 网页入口：<https://tc.c11.azui.pw/azcar/>
 
 ## 当前版本
 
