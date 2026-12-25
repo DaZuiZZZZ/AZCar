@@ -3,8 +3,8 @@
   "identifier": "com.azcar.app.source",
   "subtitle": "AZMovie 联动 · 局域网记录仪与远程看车",
   "description": "AZCar 是原生 iOS 客户端：只连接 AZMovie，支持扫码/6 位绑定码配对、远程哨兵开关、四路远程看车与单路放大、哨兵事件原图、转向补盲与仪表投屏设置、局域网查看车机 U 盘记录仪（按当前 iPhone 网段扫描）。",
-  "iconURL": "https://yc.azui.pw/azcar/icon.png",
-  "website": "https://yc.azui.pw/azcar/",
+  "iconURL": "https://tc.c11.azui.pw/azcar/icon.png",
+  "website": "https://tc.c11.azui.pw/azcar/",
   "tintColor": "#2F6BFF",
   "featuredApps": [
     "com.azcar.app"
@@ -16,7 +16,7 @@
       "developerName": "AZCar",
       "subtitle": "AZMovie 联动 · 远程看车与记录仪",
       "localizedDescription": "AZCar（原生 UIKit，iOS 16+）仅连接 AZMovie 车机端。支持扫码/6 位绑定码配对、多台 AZMovie 绑定、远程哨兵开关、四路远程看车与单路放大、3 分钟看车租约、哨兵事件原图、局域网查看车机 U 盘记录仪；首页提供远程看车、局域网记录仪、哨兵事件、绑定与设置四个快捷入口。",
-      "iconURL": "https://yc.azui.pw/azcar/icon.png",
+      "iconURL": "https://tc.c11.azui.pw/azcar/icon.png",
       "tintColor": "#2F6BFF",
       "category": "utilities",
       "screenshots": [],
@@ -26,7 +26,7 @@
           "buildVersion": "290",
           "date": "2026-12-25T13:45:17Z",
           "localizedDescription": "AZCar 2.9.0：补全首页快捷入口跳转（远程看车 / 局域网记录仪 / 哨兵事件 / 绑定与设置），头像直达我的、铃铛直达事件；远程看车单次租约由 1 分钟延长为 3 分钟（请求 ttl=180，倒计时同步 03:00）；更新应用图标并清理旧品牌文案。",
-          "downloadURL": "https://yc.azui.pw/azcar/ipa/AZCar-2.9.0.ipa",
+          "downloadURL": "https://tc.c11.azui.pw/azcar/ipa/AZCar-2.9.0.ipa",
           "size": 1253846,
           "minOSVersion": "16.0"
         }
