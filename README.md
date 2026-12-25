@@ -1,8 +1,8 @@
 # AZCar · SideStore 源
 
-- 源地址：<https://dazuizzzz.github.io/AZCar/source.json>
-- 一键添加：`sidestore://source?url=https%3A%2F%2Fdazuizzzz.github.io%2FAZCar%2Fsource.json`
-- 网页入口：<https://dazuizzzz.github.io/AZCar/>
+- 源地址：<https://yc.azui.pw/azcar/source.json>（实际静态文件托管在国内阿里云 `47.112.133.234:/opt/azcar-source`，由 `https://yc.azui.pw/azcar/` 反代）
+- 一键添加：`sidestore://source?url=https%3A%2F%2Fyc.azui.pw%2Fazcar%2Fsource.json`
+- 网页入口：<https://yc.azui.pw/azcar/>
 
 ## 当前版本
 
@@ -42,4 +42,4 @@ AZCar 是原生 iOS 客户端，只连接 AZMovie，不包含云车控：
 - `icon.png`、`qr.png` — 源图标与扫码添加源二维码
 - `index.html` — 源主页
 
-后续发版：构建新 Release IPA 并按 `AZCar-<版本>.ipa` 命名替换 `ipa/` 下旧包，更新 `source.json`、`index.html`、README 后推送 `main`，再 `gh release create v<版本> ipa/AZCar-<版本>.ipa -t "AZCar <版本>"`。
+后续发版：构建新 IPA 后上传到国内阿里云 `47.112.133.234:/opt/azcar-source/ipa/AZCar-<版本>.ipa`，更新服务器上的 `source.json`、`index.html`、`qr.png`、`README.md`；GitHub 仓库保留旧源地址兼容入口并同步更新。
