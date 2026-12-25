@@ -46,7 +46,7 @@
         <h1>AZCar</h1>
         <p class="sub">AZMovie 联动 · 零跑云可选直连 · 远程看车、哨兵与局域网记录仪 · 原生 iOS 客户端</p>
         <div class="badges">
-          <span class="badge">v2.9.2 (292)</span>
+          <span class="badge">v2.9.3 (293)</span>
           <span class="badge">iOS 16.0+</span>
           <span class="badge">SideStore 源</span>
         </div>
@@ -63,8 +63,8 @@
           <button class="copy-btn" onclick="copyUrl()">复制</button>
         </div>
         <p class="note">若按钮未跳转：打开 SideStore →「我的」→「添加源」→ 粘贴上面的源地址。SideStore 会自动使用本机签名完成安装。</p>
-        <a class="btn btn-ghost" href="ipa/AZCar-2.9.2.ipa" download>直接下载未签名 IPA（1.31 MB）</a>
-        <p class="note">当前版本：2.9.2（build 292，iOS 16.0+，包名 <code>com.azcar.app</code>）。以 AZMovie 联动为主，可选直连零跑官方云用于休眠唤醒（入口：我的 → 顶部蓝色用户栏）。</p>
+        <a class="btn btn-ghost" href="ipa/AZCar-2.9.3.ipa" download>直接下载未签名 IPA（1.30 MB）</a>
+        <p class="note">当前版本：2.9.3（build 293，iOS 16.0+，包名 <code>com.azcar.app</code>）。以 AZMovie 联动为主，可选直连零跑官方云用于休眠唤醒（入口：我的 → 顶部蓝色用户栏）。</p>
       </div>
 
       <div class="card">
@@ -72,7 +72,7 @@
         <ol class="steps">
           <li>确认 iPhone 已安装 SideStore 并完成配对签名。</li>
           <li>点「在 SideStore 中打开源」，或在 SideStore 中粘贴源地址添加。</li>
-          <li>进入「AZCar 源」→ AZCar → 安装 2.9.2（覆盖安装后会保留原有 AZMovie 绑定）。</li>
+          <li>进入「AZCar 源」→ AZCar → 安装 2.9.3（覆盖安装后会保留原有 AZMovie 绑定）。</li>
           <li>打开车机 AZMovie →「AZCar 同步」，用手机扫码或输入 6 位绑定码。</li>
           <li>可选登录零跑云：进入「我的」→ 点击顶部蓝色用户栏 → 短信登录并设置 4 位操作密码；远程看车发现车辆休眠时会自动发送「关闭电池加热」唤醒。</li>
           <li>局域网看记录仪：在 iPhone 打开个人热点，车机连接该热点后进入「局域网记录仪」。</li>
@@ -84,10 +84,10 @@
     </section>
 
     <section class="card" style="margin-top:18px;">
-      <h2>2.9.2 更新内容</h2>
-      <p class="note" style="margin-top:0;"><b>零跑官方云可选直连：</b>「我的」顶部蓝色用户状态栏可点击进入登录页，短信验证码直连零跑中国区官方云；凭据只保存在本机、不经 AZCar / C11Hub 转发。登录后可设置 4 位操作密码并随时退出登录。</p>
-      <p class="note"><b>看车休眠唤醒：</b>点击远程看车先读取 AZMovie 最后心跳；超过约 8 秒视为休眠，自动下发 cmdId 160 <code>{"value":"ptcoff"}</code>（关闭电池加热）尝试唤醒，随后每 2 秒检查心跳、最长等待 60 秒，车辆上线后继续原四路看车流程；唤醒失败或超时可重试。未登录时保持原流程并提示无法自动唤醒。</p>
-      <p class="note"><b>说明：</b>登录默认使用账号下第一辆绑定车作为唤醒目标，不会主动开启电池加热。登录 / 操作密码 / 退出流程已用 DEBUG mock 测试，原有 UI 测试回归通过；真实登录与实车唤醒需在真机验证。IPA 未签名，由 SideStore 本机签名安装。</p>
+      <h2>2.9.3 更新内容</h2>
+      <p class="note" style="margin-top:0;"><b>登录协议对齐轻驭：</b>零跑官方云短信与登录请求改为轻驭（LeapLite）1.22.98 / 3.21.3-2 同款协议：5 个账号请求头、登录 <code>pageUrl=精选</code>、不上报伪造的 <code>smDeviceId</code>；新网关登录、车辆列表、操作密码校验与远程唤醒（cmdId 160 关闭电池加热）同步沿用轻驭链路。</p>
+      <p class="note"><b>风控规避与恢复：</b>升级到 2.9.3 后首次启动会轮换一次 2.9.2 遗留的设备标识，避免继续复用被风控标记的指纹；若零跑云仍返回「安全风控临时管控」，页面会提示等待 15–30 分钟后再试，期间不要反复获取验证码或重复登录。</p>
+      <p class="note"><b>验证说明：</b>已完成登录/车辆列表/操作密码/唤醒指令的本地协议自测、Debug 模拟器编译与 Release 真机包编译，未主动请求零跑云接口；真实账号登录仍受零跑账号侧临时风控影响，需等待后再在真机验证。IPA 未签名，由 SideStore 本机签名安装。</p>
     </section>
 
     <p class="links">
