@@ -2,7 +2,7 @@
   "name": "AZCar 源",
   "identifier": "com.azcar.app.source",
   "subtitle": "AZMovie 联动 · 零跑云可选直连 · 远程看车与记录仪",
-  "description": "AZCar 是原生 iOS 客户端：连接 AZMovie，支持扫码/6 位绑定码配对、远程哨兵开关、四路远程看车与单路放大、哨兵事件原图、局域网查看车机 U 盘记录仪；并可选直连零跑中国区官方云登录，在远程看车时按 AZMovie 最后心跳自动发送「关闭电池加热」唤醒休眠车辆。",
+  "description": "AZCar 是原生 iOS 客户端：连接 AZMovie，支持扫码/6 位绑定码配对、远程哨兵开关、四路远程看车与单路放大、哨兵事件原图与事件视频回传、局域网查看车机 U 盘记录仪；并可选直连零跑中国区官方云登录，在远程看车时按 AZMovie 最后心跳自动发送「关闭电池加热」唤醒休眠车辆。",
   "iconURL": "https://tc.c11.azui.pw/azcar/icon.png",
   "website": "https://tc.c11.azui.pw/azcar/",
   "tintColor": "#2F6BFF",
@@ -14,20 +14,20 @@
       "name": "AZCar",
       "bundleIdentifier": "com.azcar.app",
       "developerName": "AZCar",
-      "subtitle": "AZMovie 联动 · 零跑云唤醒与记录仪",
-      "localizedDescription": "AZCar（原生 UIKit，iOS 16+）以 AZMovie 联动为主，并支持可选直连零跑中国区官方云登录（「我的」顶部蓝色用户栏进入，凭据只存本机、不经 AZCar 服务器转发）。支持扫码/6 位绑定码配对、多台 AZMovie 绑定、远程哨兵开关、四路远程看车与单路放大、3 分钟看车租约、哨兵事件原图、局域网查看车机 U 盘记录仪；登录零跑云并设置 4 位操作密码后，点击远程看车会先检查 AZMovie 最后心跳，超过约 8 秒判定休眠并下发关闭电池加热唤醒指令。2.9.3 登录协议对齐轻驭 1.22.98，不再上报 smDeviceId，并在升级后轮换旧设备标识。",
+      "subtitle": "AZMovie 联动 · 事件视频回传 · 零跑云唤醒",
+      "localizedDescription": "AZCar（原生 UIKit，iOS 16+）以 AZMovie 联动为主，支持扫码/6 位绑定码配对、多台 AZMovie 绑定、远程哨兵开关、四路远程看车与单路放大、3 分钟看车租约、哨兵事件原图，以及经服务器回传的哨兵事件视频（AZMovie 端优先 H.265 硬件压缩，无硬件编码时回退 H.264，AZCar 按需下载并用原生 AVPlayer 播放，不再必须连接局域网记录仪，仅保留最近 12 条）。并可选直连零跑中国区官方云登录（「我的」顶部蓝色用户栏进入，凭据只存本机、不经 AZCar 服务器转发），点击远程看车时按 AZMovie 最后心跳自动发送「关闭电池加热」唤醒休眠车辆。2.9.4 新增哨兵事件视频查看入口与原生播放。",
       "iconURL": "https://tc.c11.azui.pw/azcar/icon.png",
       "tintColor": "#2F6BFF",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "2.9.3",
-          "buildVersion": "293",
-          "date": "2026-12-25T20:30:18Z",
-          "localizedDescription": "AZCar 2.9.3：修复零跑官方云登录触发风控。账号登录链路改为完全对齐轻驭（LeapLite 1.22.98 / 3.21.3-2）：短信与登录请求使用轻驭同款 5 个请求头，登录 pageUrl 改为「精选」，不再上报 iOS 端伪造的 smDeviceId；新网关登录、车辆列表、操作密码校验与车控（cmdId 160 关闭电池加热）也同步切到轻驭 1.22.98 链路。升级 2.9.3 后首次启动会轮换一次 2.9.2 遗留的设备标识，避免复用已被风控标记的指纹；遇到临时管控时会提示等待 15–30 分钟后再试。已完成协议请求构造本地自测、Debug 模拟器编译与 Release 真机包编译；真实零跑账号登录仍可能受账号侧临时风控影响，需等待风控解除后真机验证。",
-          "downloadURL": "https://tc.c11.azui.pw/azcar/ipa/AZCar-2.9.3.ipa",
-          "size": 1365556,
+          "version": "2.9.4",
+          "buildVersion": "294",
+          "date": "2026-12-25T21:22:05Z",
+          "localizedDescription": "AZCar 2.9.4：新增哨兵事件视频回传与查看。AZMovie 在事件录像封口后将事件片段压缩为单个 MP4（优先 H.265 硬件编码，无硬件编码或失败时回退 H.264），通过服务器鉴权上传；AZCar 在事件卡片与事件原图页提供「查看视频 / 加载视频」入口，按需下载到本机缓存并用原生 AVPlayer 播放，无需连接局域网记录仪；服务端每条车机仅保留最近 12 条事件视频。已完成服务端接口、车机端上传与手机端下载播放的端到端验证（模拟器与调试包）。",
+          "downloadURL": "https://tc.c11.azui.pw/azcar/ipa/AZCar-2.9.4.ipa",
+          "size": 1408886,
           "minOSVersion": "16.0"
         }
       ],
@@ -38,9 +38,9 @@
           "NSCameraUsageDescription": "用于扫描 AZMovie「AZCar 同步」页上的绑定二维码"
         }
       },
-      "version": "2.9.3",
-      "versionDate": "2026-12-25T20:30:18Z",
-      "size": 1365556
+      "version": "2.9.4",
+      "versionDate": "2026-12-25T21:22:05Z",
+      "size": 1408886
     }
   ]
 }
