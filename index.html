@@ -46,7 +46,7 @@
         <h1>AZCar</h1>
         <p class="sub">AZMovie 联动 · 零跑云可选直连 · 远程看车、哨兵、事件视频与局域网记录仪 · 原生 iOS 客户端</p>
         <div class="badges">
-          <span class="badge">v2.9.4 (294)</span>
+          <span class="badge">v2.9.5 (295)</span>
           <span class="badge">iOS 16.0+</span>
           <span class="badge">SideStore 源</span>
         </div>
@@ -63,8 +63,8 @@
           <button class="copy-btn" onclick="copyUrl()">复制</button>
         </div>
         <p class="note">若按钮未跳转：打开 SideStore →「我的」→「添加源」→ 粘贴上面的源地址。SideStore 会自动使用本机签名完成安装。</p>
-        <a class="btn btn-ghost" href="ipa/AZCar-2.9.4.ipa" download>直接下载未签名 IPA（1.34 MB）</a>
-        <p class="note">当前版本：2.9.4（build 294，iOS 16.0+，包名 <code>com.azcar.app</code>）。以 AZMovie 联动为主，可选直连零跑官方云用于休眠唤醒（入口：我的 → 顶部蓝色用户栏）。</p>
+        <a class="btn btn-ghost" href="ipa/AZCar-2.9.5.ipa" download>直接下载未签名 IPA（1.34 MB）</a>
+        <p class="note">当前版本：2.9.5（build 295，iOS 16.0+，包名 <code>com.azcar.app</code>）。以 AZMovie 联动为主，可选直连零跑官方云用于休眠唤醒（入口：我的 → 顶部蓝色用户栏）。</p>
       </div>
 
       <div class="card">
@@ -72,7 +72,7 @@
         <ol class="steps">
           <li>确认 iPhone 已安装 SideStore 并完成配对签名。</li>
           <li>点「在 SideStore 中打开源」，或在 SideStore 中粘贴源地址添加。</li>
-          <li>进入「AZCar 源」→ AZCar → 安装 2.9.4（覆盖安装后会保留原有 AZMovie 绑定）。</li>
+          <li>进入「AZCar 源」→ AZCar → 安装 2.9.5（覆盖安装后会保留原有 AZMovie 绑定）。</li>
           <li>打开车机 AZMovie →「AZCar 同步」，用手机扫码或输入 6 位绑定码。</li>
           <li>可选登录零跑云：进入「我的」→ 点击顶部蓝色用户栏 → 短信登录并设置 4 位操作密码；远程看车发现车辆休眠时会自动发送「关闭电池加热」唤醒。</li>
           <li>局域网看记录仪：在 iPhone 打开个人热点，车机连接该热点后进入「局域网记录仪」。</li>
@@ -84,10 +84,10 @@
     </section>
 
     <section class="card" style="margin-top:18px;">
-      <h2>2.9.4 更新内容</h2>
-      <p class="note" style="margin-top:0;"><b>哨兵事件视频回传：</b>AZMovie 在事件录像封口后，将事件前后片段转码为单个 MP4（优先 H.265 硬件编码，无硬件编码或失败时回退 H.264），通过鉴权上传到服务器；AZCar 在事件卡片和事件原图页提供「查看视频 / 加载视频」入口，按需下载到本机缓存并用原生 AVPlayer 播放，不再必须连接局域网记录仪。</p>
-      <p class="note"><b>压缩与保留策略：</b>事件视频按 1280×960、15 fps、约 1.5 Mbps 压缩，单条上限约 38 秒；每台车机仅保留最近 12 条。未绑定或解除绑定时，对应事件视频会一并清理。</p>
-      <p class="note"><b>验证说明：</b>服务端上传/元数据/下载接口、车机端转码上传与手机端下载播放已完成端到端验证。测试模拟器无硬件 HEVC 编码器，实际回退 H.264；真实车机检测到硬件 HEVC 编码器时自动使用 H.265，元数据与页面会显示实际编码。IPA 未签名，由 SideStore 本机签名安装。</p>
+      <h2>2.9.5 更新内容</h2>
+      <p class="note" style="margin-top:0;"><b>远程看车升级为 H.265/H.264 直播：</b>车机端实时将四路画面编码为 H.265（无硬件编码时自动回退 H.264），经鉴权 HTTPS 中转输出 HLS 分片，iOS 端使用原生 AVPlayer 播放，支持四宫格与单路放大，明显降低带宽占用并减少旧版逐帧轮询的卡顿。</p>
+      <p class="note"><b>播放稳定性：</b>修复直播缓冲配置导致播放器停在首帧的问题，进入看车页后自动进入「H.265/H.264 实时直播中」。</p>
+      <p class="note"><b>验证说明：</b>已在真实车机与 iOS 模拟器完成端到端验证（车机编码上传、服务端 HLS、iPhone 端 AVPlayer 四路直播）。IPA 未签名，由 SideStore 本机签名安装。</p>
     </section>
 
     <p class="links">

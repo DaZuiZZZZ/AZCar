@@ -15,19 +15,19 @@
       "bundleIdentifier": "com.azcar.app",
       "developerName": "AZCar",
       "subtitle": "AZMovie 联动 · 事件视频回传 · 零跑云唤醒",
-      "localizedDescription": "AZCar（原生 UIKit，iOS 16+）以 AZMovie 联动为主，支持扫码/6 位绑定码配对、多台 AZMovie 绑定、远程哨兵开关、四路远程看车与单路放大、3 分钟看车租约、哨兵事件原图，以及经服务器回传的哨兵事件视频（AZMovie 端优先 H.265 硬件压缩，无硬件编码时回退 H.264，AZCar 按需下载并用原生 AVPlayer 播放，不再必须连接局域网记录仪，仅保留最近 12 条）。并可选直连零跑中国区官方云登录（「我的」顶部蓝色用户栏进入，凭据只存本机、不经 AZCar 服务器转发），点击远程看车时按 AZMovie 最后心跳自动发送「关闭电池加热」唤醒休眠车辆。2.9.4 新增哨兵事件视频查看入口与原生播放。",
+      "localizedDescription": "AZCar（原生 UIKit，iOS 16+）以 AZMovie 联动为主，支持扫码/6 位绑定码配对、多台 AZMovie 绑定、远程哨兵开关、四路远程看车与单路放大、3 分钟看车租约、哨兵事件原图，以及经服务器回传的哨兵事件视频（AZMovie 端优先 H.265 硬件压缩，无硬件编码时回退 H.264，AZCar 按需下载并用原生 AVPlayer 播放，不再必须连接局域网记录仪，仅保留最近 12 条）。并可选直连零跑中国区官方云登录（「我的」顶部蓝色用户栏进入，凭据只存本机、不经 AZCar 服务器转发），点击远程看车时按 AZMovie 最后心跳自动发送「关闭电池加热」唤醒休眠车辆。2.9.4 新增哨兵事件视频查看入口与原生播放；2.9.5 远程看车升级为 H.265/H.264 压缩 HLS 直播，原生 AVPlayer 播放，支持四宫格与单路放大。",
       "iconURL": "https://tc.c11.azui.pw/azcar/icon.png",
       "tintColor": "#2F6BFF",
       "category": "utilities",
       "screenshots": [],
       "versions": [
         {
-          "version": "2.9.4",
-          "buildVersion": "294",
-          "date": "2026-12-25T21:22:05Z",
-          "localizedDescription": "AZCar 2.9.4：新增哨兵事件视频回传与查看。AZMovie 在事件录像封口后将事件片段压缩为单个 MP4（优先 H.265 硬件编码，无硬件编码或失败时回退 H.264），通过服务器鉴权上传；AZCar 在事件卡片与事件原图页提供「查看视频 / 加载视频」入口，按需下载到本机缓存并用原生 AVPlayer 播放，无需连接局域网记录仪；服务端每条车机仅保留最近 12 条事件视频。已完成服务端接口、车机端上传与手机端下载播放的端到端验证（模拟器与调试包）。",
-          "downloadURL": "https://tc.c11.azui.pw/azcar/ipa/AZCar-2.9.4.ipa",
-          "size": 1408886,
+          "version": "2.9.5",
+          "buildVersion": "295",
+          "date": "2026-12-26T11:36:57Z",
+          "localizedDescription": "AZCar 2.9.5：远程看车升级为 H.265/H.264 压缩直播。车机端将四路画面实时编码为 H.265（无硬件编码时回退 H.264），经鉴权 HTTPS 中转输出 HLS 分片；iOS 端使用原生 AVPlayer 播放，支持四宫格与单路放大，降低码率占用并改善旧版逐帧轮询的卡顿，同时修复直播缓冲配置导致停在首帧的问题。已完成实车与模拟器端到端验证。",
+          "downloadURL": "https://tc.c11.azui.pw/azcar/ipa/AZCar-2.9.5.ipa",
+          "size": 1405356,
           "minOSVersion": "16.0"
         }
       ],
@@ -38,9 +38,9 @@
           "NSCameraUsageDescription": "用于扫描 AZMovie「AZCar 同步」页上的绑定二维码"
         }
       },
-      "version": "2.9.4",
-      "versionDate": "2026-12-25T21:22:05Z",
-      "size": 1408886
+      "version": "2.9.5",
+      "versionDate": "2026-12-26T11:36:57Z",
+      "size": 1405356
     }
   ]
 }
